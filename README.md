@@ -1,6 +1,6 @@
 # SkeleCap
 
-**Video in, rig-ready 3D skeleton out.**
+**Video in, rig-ready animated 3D skeleton out.**
 
 SkeleCap is a motion-capture tool for animators. It turns ordinary video into a clean 3D skeleton that you can drop straight onto a rig in Blender, Unity or Unreal. You don't need a suit, markers or a studio.
 
