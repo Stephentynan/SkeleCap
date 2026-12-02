@@ -31,4 +31,4 @@ Do you hold motion capture, animation, rigs or tracked video that could help? Wo
 
 ---
 
-© 2026 Stephen Tynan. All rights reserved.
+© 2026 MyBotsAi, LLC. All rights reserved.
