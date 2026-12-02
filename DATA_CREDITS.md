@@ -46,7 +46,7 @@ Sources licensed directly from their owners are not listed here unless the owner
 | SpaceAnimal | CC BY 4.0 | Zenodo 15272849 |
 | Mirror-fish | CC BY 4.0 | Paninski lab, Columbia University |
 | DeepPoseKit data | Apache 2.0 | Graving et al. |
-| CtrlAni3D | MIT | Jin Lv et al., AniMer (arXiv 2412.00837) |
+| CtrlAni3D | MIT | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 (arXiv:2412.00837) |
 
 ## Characters, environments and models
 
