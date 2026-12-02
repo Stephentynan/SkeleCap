@@ -53,6 +53,7 @@ Sources licensed directly from their owners are not listed here unless the owner
 
 | Source | Licence | Credit |
 |---|---|---|
+| Amateur Drawings Dataset | MIT | Meta AnimatedDrawings; Smith et al., "A Method for Animating Children's Drawings of the Human Figure", *ACM Transactions on Graphics* 2023 |
 | Microsoft Rocketbox avatars | MIT | Microsoft |
 | Blender Studio characters | CC BY 4.0 | Blender Studio |
 | Quaternius models | CC0 | Quaternius |
