@@ -1,6 +1,6 @@
-"""Build docs/credits.html from DATA_CREDITS.md and DATA_POLICY.md, so the Credits & licensing tab never drifts from them.
+"""Build site/credits.html from DATA_CREDITS.md and DATA_POLICY.md, so the Credits & licensing tab never drifts from them.
 
-    python3 build_site.py        # run from this folder; writes docs/credits.html
+    python3 build_site.py        # run from this folder; writes site/credits.html (the mybotsai.com copy; docs/ only redirects there)
 
 Edit DATA_CREDITS.md or DATA_POLICY.md, then run this. Standard library only.
 """
@@ -181,6 +181,6 @@ def page() -> str:
 
 
 if __name__ == "__main__":
-    out = HERE / "docs" / "credits.html"
+    out = HERE / "site" / "credits.html"
     out.write_text(page(), encoding="utf-8")
     print("wrote", out, out.stat().st_size, "bytes")
