@@ -16,6 +16,8 @@ These people chose to share their work with us and asked to be credited. Thank y
 | [Truebones motion library](https://truebones.gumroad.com/l/vlvPq) | [Truebones royalty-free terms](https://truebones.gumroad.com/l/vlvPq) | Truebones (truebones.com) |
 | [Facemap mouse face keypoints](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957) | Written permission from HHMI Janelia | Syeda et al., "Facemap: a framework for modeling neural activity based on orofacial tracking", *Nature Neuroscience* 2024 ([doi 10.1038/s41593-023-01490-6](https://doi.org/10.1038/s41593-023-01490-6)); Stringer lab, HHMI Janelia Research Campus ([janelia.figshare 23712957](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957)) |
 | [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access; shared by the author, who confirmed in writing it is open to the public | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
+| [TACO](https://taco2024.github.io/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Liu et al., CVPR 2024 ([arXiv 2401.08399](https://arxiv.org/abs/2401.08399)) |
+| [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
 
 ## Human motion capture
 
@@ -46,7 +48,6 @@ These people chose to share their work with us and asked to be credited. Thank y
 | [DFKI hand motion embodiment](https://zenodo.org/records/20180859) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Fabisch, DFKI Robotics Innovation Center, [Zenodo 20180859](https://zenodo.org/records/20180859); Fabisch et al., Humanoids 2022 ([doi 10.1109/Humanoids53995.2022.10000165](https://doi.org/10.1109/Humanoids53995.2022.10000165)) |
 | [Finger joint linkage](https://zenodo.org/records/6451662) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Roda-Sales, Sancho-Bru, Vergara, [Zenodo 6451662](https://zenodo.org/records/6451662); PeerJ [doi 10.7717/peerj.14051](https://doi.org/10.7717/peerj.14051) |
 | [Weighted baseball training](https://figshare.com/articles/14072936) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Lindley, figshare [doi 10.6084/m9.figshare.14072936](https://doi.org/10.6084/m9.figshare.14072936) |
-| [TACO](https://taco2024.github.io/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Liu et al., CVPR 2024 ([arXiv 2401.08399](https://arxiv.org/abs/2401.08399)) |
 
 ## Animals
 
@@ -62,7 +63,6 @@ These people chose to share their work with us and asked to be credited. Thank y
 | [SpaceAnimal](https://zenodo.org/records/15272849) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Zenodo 15272849](https://zenodo.org/records/15272849) |
 | [Mirror-fish](https://huggingface.co/datasets/paninski-lab/mirror-fish) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Data collected by Pedraja, Ehrlich and Noone (Sawtell Lab, Columbia University); Whiteway et al., figshare [doi 10.6084/m9.figshare.24993363](https://doi.org/10.6084/m9.figshare.24993363); please cite Biderman et al. 2024 ([doi 10.1038/s41592-024-02319-1](https://doi.org/10.1038/s41592-024-02319-1)) |
 | [DeepPoseKit data](https://github.com/jgraving/DeepPoseKit-Data) | [Apache 2.0](https://github.com/jgraving/DeepPoseKit-Data/blob/master/LICENSE.md) | Graving et al., eLife 2019 ([doi 10.7554/eLife.47994](https://doi.org/10.7554/eLife.47994)) |
-| [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
 | [Centipede traction forces](https://zenodo.org/records/10926904) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Rieu et al., [Zenodo 10926904](https://zenodo.org/records/10926904) |
 | [C. elegans behavioural database](https://zenodo.org/records/1017326) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Javer et al. (OpenWorm), [Zenodo 1017326](https://zenodo.org/records/1017326); Javer et al. 2018 ([doi 10.1038/s41592-018-0112-1](https://doi.org/10.1038/s41592-018-0112-1)), Yemini et al. 2013 ([doi 10.1038/nmeth.2560](https://doi.org/10.1038/nmeth.2560)) |
 
