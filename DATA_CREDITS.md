@@ -2,7 +2,7 @@
 
 These openly licensed datasets, motion libraries and assets help train or build SkeleCap, and we thank everyone who released them. Each is used under the licence shown, and none of the original files are redistributed here.
 
-Sources licensed directly from their owners are not listed here unless the owner asks to be credited.
+Sources licensed directly from their owners are not listed here unless the owner asks to be credited. We also use public-domain (CC0) material, which needs no credit, with thanks to everyone who released it.
 
 Where a licence asks for it: we have changed the data (converted, retargeted, rendered or cropped it); none of the original files are redistributed.
 
@@ -20,7 +20,6 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [Xsens walking paths](https://zenodo.org/records/12818935) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Carneros Prado et al., [Zenodo 12818935](https://zenodo.org/records/12818935) |
 | [Multi-activity optical and inertial capture](https://figshare.com/articles/34742223) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Xu, Tan, Liu, figshare [doi 10.6084/m9.figshare.34742223](https://doi.org/10.6084/m9.figshare.34742223) |
 | [Push recovery](https://zenodo.org/records/10512652) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Chatagnon, [Zenodo 10512652](https://zenodo.org/records/10512652) |
-| [Kyokushin karate](https://figshare.com/articles/12315629) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Szczęsna et al., Scientific Data 2021 ([doi 10.1038/s41597-021-00801-5](https://doi.org/10.1038/s41597-021-00801-5)), [figshare 12315629](https://figshare.com/articles/12315629) |
 | [Road and time-trial cycling](https://zenodo.org/records/10668611) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Kyriakou et al., [Zenodo 10668611](https://zenodo.org/records/10668611) |
 | [Dyadic team sports](https://doi.org/10.34894/LZPY3B) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Oonk et al., DataverseNL [doi:10.34894/LZPY3B](https://doi.org/10.34894/LZPY3B) |
 | [Fitness movements](https://zenodo.org/records/19720803) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Capital University of Physical Education and Sports, [Zenodo 19720803](https://zenodo.org/records/19720803) |
@@ -28,9 +27,7 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [Motion matching locomotion](https://zenodo.org/records/17220516) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Ponton et al., Environment-aware Motion Matching, [doi 10.1145/3763334](https://doi.org/10.1145/3763334) ([Zenodo 17220516](https://zenodo.org/records/17220516)) |
 | [ARKit / Vicon exercises](https://zenodo.org/records/6527283) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Reimer et al. 2022 ([doi 10.3390/app12104806](https://doi.org/10.3390/app12104806)), [Zenodo 6527283](https://zenodo.org/records/6527283) |
 | [Gait of 50 adults at five speeds](https://figshare.com/articles/7734767) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Moissenet and Schreiber, figshare [doi 10.6084/m9.figshare.7734767](https://doi.org/10.6084/m9.figshare.7734767) |
-| [Overground gait, adults and stroke survivors](https://figshare.com/articles/24192480) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Van Criekinge et al., [figshare 24192480](https://figshare.com/articles/24192480) and [figshare 24192483](https://figshare.com/articles/24192483) (C3D files) |
 | [Stand to sit](https://zenodo.org/records/14285542) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Jeon, [Zenodo 14285542](https://zenodo.org/records/14285542) |
-| [Sign-language mocap archive](https://huggingface.co/datasets/StudioGaltMocap/sign-language-mocap-archive) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Studio Galt (2026), Sign Language Mocap Archive, [Zenodo 24378054](https://zenodo.org/records/24378054) |
 | [Harmony4D](https://huggingface.co/datasets/Jyun-Ting/Harmony4D) | [MIT](https://huggingface.co/datasets/Jyun-Ting/Harmony4D) | Jyun-Ting Song et al. |
 | [Truebones motion library](https://truebones.gumroad.com/l/vlvPq) | [Truebones royalty-free terms](https://truebones.gumroad.com/l/vlvPq) | Truebones (truebones.com) |
 | [Karate training longitudinal study](https://doi.org/10.5683/SP3/2MZQXI) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Jonathan Lin, University of Waterloo, Borealis [doi:10.5683/SP3/2MZQXI](https://doi.org/10.5683/SP3/2MZQXI) |
@@ -59,9 +56,7 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [Facemap mouse face keypoints](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957) | Written permission from HHMI Janelia | Syeda et al., "Facemap: a framework for modeling neural activity based on orofacial tracking", *Nature Neuroscience* 2024 ([doi 10.1038/s41593-023-01490-6](https://doi.org/10.1038/s41593-023-01490-6)); Stringer lab, HHMI Janelia Research Campus ([janelia.figshare 23712957](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957)) |
 | [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access; shared by the author, who confirmed in writing it is open to the public | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
 | [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
-| [Sea star locomotion kinematics](https://zenodo.org/records/10199523) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | McHenry, Po, Kanso, Dryad [doi:10.5061/dryad.hqbzkh1p3](https://doi.org/10.5061/dryad.hqbzkh1p3) |
 | [Centipede traction forces](https://zenodo.org/records/10926904) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Rieu et al., [Zenodo 10926904](https://zenodo.org/records/10926904) |
-| [NeuroMechFly tethered walking](https://doi.org/10.7910/DVN/Y3TAEC) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Lobato Rios, EPFL, [doi:10.7910/DVN/Y3TAEC](https://doi.org/10.7910/DVN/Y3TAEC) |
 | [C. elegans behavioural database](https://zenodo.org/records/1017326) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Javer et al. (OpenWorm), [Zenodo 1017326](https://zenodo.org/records/1017326); Javer et al. 2018 ([doi 10.1038/s41592-018-0112-1](https://doi.org/10.1038/s41592-018-0112-1)), Yemini et al. 2013 ([doi 10.1038/nmeth.2560](https://doi.org/10.1038/nmeth.2560)) |
 
 ## Characters, environments and models
@@ -71,11 +66,7 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [Amateur Drawings Dataset](https://github.com/facebookresearch/AnimatedDrawings) | [MIT](https://github.com/facebookresearch/AnimatedDrawings/blob/main/LICENSE) | Meta AnimatedDrawings; Smith et al., "A Method for Animating Children's Drawings of the Human Figure", *ACM Transactions on Graphics* 2023 ([doi 10.1145/3592788](https://doi.org/10.1145/3592788)) |
 | [Microsoft Rocketbox avatars](https://github.com/microsoft/Microsoft-Rocketbox) | [MIT](https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md) | Microsoft; Gonzalez-Franco et al., Frontiers in Virtual Reality 2020 ([doi 10.3389/frvir.2020.561558](https://doi.org/10.3389/frvir.2020.561558)) |
 | [Blender Studio characters](https://studio.blender.org/characters/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([terms](https://studio.blender.org/terms-and-conditions/)) | Each rig as credited on its page: "<Name> Rig (CC) Blender Foundation / studio.blender.org" (Alpha, Autumn, Default Cube, Einar, Elder Sprite, Ellie, Forest Animals, Gabby, Huginn, Jay, Lunte, Pack-Bot, Phil, Phileas, Pip, Rain, Rex, Security-Bot, Snow, Spring, Sprite, Victoria) |
-| [Quaternius models](https://quaternius.com/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Quaternius (Universal Animation Library 1 and 2) |
-| [KayKit](https://kaylousberg.itch.io/kaykit-adventurers) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Kay Lousberg |
 | [Infinigen](https://github.com/princeton-vl/infinigen) | [BSD-3](https://github.com/princeton-vl/infinigen/blob/main/LICENSE) | Princeton Vision & Learning Lab |
-| [Poly Haven HDRIs](https://polyhaven.com/hdris) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Poly Haven ([terms](https://polyhaven.com/license)) |
-| Blender studio lights and matcaps | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | Blender Foundation (HDRIs from Poly Haven, Greg Zaal) |
 | [DINOv2](https://github.com/facebookresearch/dinov2) | [Apache 2.0](https://github.com/facebookresearch/dinov2/blob/main/LICENSE) | Meta AI |
 | [DINOv3](https://github.com/facebookresearch/dinov3) | [DINOv3 License](https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md) | Meta AI |
 
