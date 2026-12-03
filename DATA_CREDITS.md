@@ -12,6 +12,7 @@ These people chose to share their work with us and asked to be credited. Thank y
 
 | Source | Licence | Credit |
 |---|---|---|
+| [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu/) | [CMU free-use terms](http://mocap.cs.cmu.edu/) | The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Carnegie Mellon University |
 | [Truebones motion library](https://truebones.gumroad.com/l/vlvPq) | [Truebones royalty-free terms](https://truebones.gumroad.com/l/vlvPq) | Truebones (truebones.com) |
 | [Facemap mouse face keypoints](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957) | Written permission from HHMI Janelia | Syeda et al., "Facemap: a framework for modeling neural activity based on orofacial tracking", *Nature Neuroscience* 2024 ([doi 10.1038/s41593-023-01490-6](https://doi.org/10.1038/s41593-023-01490-6)); Stringer lab, HHMI Janelia Research Campus ([janelia.figshare 23712957](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957)) |
 | [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access; shared by the author, who confirmed in writing it is open to the public | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
@@ -20,7 +21,6 @@ These people chose to share their work with us and asked to be credited. Thank y
 
 | Source | Licence | Credit |
 |---|---|---|
-| [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu/) | [CMU free-use terms](http://mocap.cs.cmu.edu/) | The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Carnegie Mellon University |
 | [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/system-data) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Open Motion Project by ACCAD / The Ohio State University (Advanced Computing Center for the Arts and Design) |
 | [100STYLE](https://zenodo.org/records/8127870) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Ian Mason, Sebastian Starke, Taku Komura, [Zenodo 8127870](https://zenodo.org/records/8127870) (paper [doi 10.1145/3522618](https://doi.org/10.1145/3522618)) |
 | [AndyData-lab-onePerson](https://zenodo.org/records/3254403) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Maurice, Malaisé, Ivaldi et al., [Zenodo 3254403](https://zenodo.org/records/3254403) |
