@@ -19,6 +19,7 @@ These people chose to share their work with us and asked to be credited. Thank y
 | [TACO](https://taco2024.github.io/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Liu et al., CVPR 2024 ([arXiv 2401.08399](https://arxiv.org/abs/2401.08399)) |
 | [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
 | [ButterFlySet](https://homepages.inf.ed.ac.uk/rbf/VAIB24PAPERS/vaib24ka.pdf) | Shared by the authors, with their permission | Amino, K. and Fujii, K., "ButterFlySet: A 2D video dataset for pose estimation of the flying butterflies in the wild", *Visual observation and analysis of Vertebrate And Insect Behavior (VAIB) 2024* ([paper](https://homepages.inf.ed.ac.uk/rbf/VAIB24PAPERS/vaib24ka.pdf)) |
+| [AP-10K](https://arxiv.org/abs/2108.12617) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (annotations) | Yu, H., Xu, Y., Zhang, J., Zhao, W., Guan, Z. and Tao, D., "AP-10K: A Benchmark for Animal Pose Estimation in the Wild", *NeurIPS 2021 Datasets and Benchmarks Track* ([paper](https://arxiv.org/abs/2108.12617)); Wuhan University and The University of Sydney. We have changed the data (converted and cropped it); none of the original files are redistributed. |
 
 ## Human motion capture
 
