@@ -6,6 +6,16 @@ Sources licensed directly from their owners are not listed here unless the owner
 
 Where a licence asks for it: we have changed the data (converted, retargeted, rendered or cropped it); none of the original files are redistributed.
 
+## Shared with us by their creators
+
+These people chose to share their work with us and asked to be credited. Thank you.
+
+| Source | Licence | Credit |
+|---|---|---|
+| [Truebones motion library](https://truebones.gumroad.com/l/vlvPq) | [Truebones royalty-free terms](https://truebones.gumroad.com/l/vlvPq) | Truebones (truebones.com) |
+| [Facemap mouse face keypoints](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957) | Written permission from HHMI Janelia | Syeda et al., "Facemap: a framework for modeling neural activity based on orofacial tracking", *Nature Neuroscience* 2024 ([doi 10.1038/s41593-023-01490-6](https://doi.org/10.1038/s41593-023-01490-6)); Stringer lab, HHMI Janelia Research Campus ([janelia.figshare 23712957](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957)) |
+| [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access; shared by the author, who confirmed in writing it is open to the public | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
+
 ## Human motion capture
 
 | Source | Licence | Credit |
@@ -29,7 +39,6 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [Gait of 50 adults at five speeds](https://figshare.com/articles/7734767) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Moissenet and Schreiber, figshare [doi 10.6084/m9.figshare.7734767](https://doi.org/10.6084/m9.figshare.7734767) |
 | [Stand to sit](https://zenodo.org/records/14285542) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Jeon, [Zenodo 14285542](https://zenodo.org/records/14285542) |
 | [Harmony4D](https://huggingface.co/datasets/Jyun-Ting/Harmony4D) | [MIT](https://huggingface.co/datasets/Jyun-Ting/Harmony4D) | Jyun-Ting Song et al. |
-| [Truebones motion library](https://truebones.gumroad.com/l/vlvPq) | [Truebones royalty-free terms](https://truebones.gumroad.com/l/vlvPq) | Truebones (truebones.com) |
 | [Karate training longitudinal study](https://doi.org/10.5683/SP3/2MZQXI) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Jonathan Lin, University of Waterloo, Borealis [doi:10.5683/SP3/2MZQXI](https://doi.org/10.5683/SP3/2MZQXI) |
 | [Traditional Lanna dance](https://zenodo.org/records/24150940) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Kitti Puritat, [Zenodo 24150940](https://zenodo.org/records/24150940) |
 | [Ninapro calibrated hand kinematics](https://zenodo.org/records/3480074) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Jarque-Bou, Atzori, Müller, [Zenodo 3480074](https://zenodo.org/records/3480074) |
@@ -53,8 +62,6 @@ Where a licence asks for it: we have changed the data (converted, retargeted, re
 | [SpaceAnimal](https://zenodo.org/records/15272849) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Zenodo 15272849](https://zenodo.org/records/15272849) |
 | [Mirror-fish](https://huggingface.co/datasets/paninski-lab/mirror-fish) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Data collected by Pedraja, Ehrlich and Noone (Sawtell Lab, Columbia University); Whiteway et al., figshare [doi 10.6084/m9.figshare.24993363](https://doi.org/10.6084/m9.figshare.24993363); please cite Biderman et al. 2024 ([doi 10.1038/s41592-024-02319-1](https://doi.org/10.1038/s41592-024-02319-1)) |
 | [DeepPoseKit data](https://github.com/jgraving/DeepPoseKit-Data) | [Apache 2.0](https://github.com/jgraving/DeepPoseKit-Data/blob/master/LICENSE.md) | Graving et al., eLife 2019 ([doi 10.7554/eLife.47994](https://doi.org/10.7554/eLife.47994)) |
-| [Facemap mouse face keypoints](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957) | Written permission from HHMI Janelia | Syeda et al., "Facemap: a framework for modeling neural activity based on orofacial tracking", *Nature Neuroscience* 2024 ([doi 10.1038/s41593-023-01490-6](https://doi.org/10.1038/s41593-023-01490-6)); Stringer lab, HHMI Janelia Research Campus ([janelia.figshare 23712957](https://janelia.figshare.com/articles/dataset/Facemap_a_framework_for_modeling_neural_activity_based_on_orofacial_tracking/23712957)) |
-| [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access; shared by the author, who confirmed in writing it is open to the public | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
 | [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
 | [Centipede traction forces](https://zenodo.org/records/10926904) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Rieu et al., [Zenodo 10926904](https://zenodo.org/records/10926904) |
 | [C. elegans behavioural database](https://zenodo.org/records/1017326) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Javer et al. (OpenWorm), [Zenodo 1017326](https://zenodo.org/records/1017326); Javer et al. 2018 ([doi 10.1038/s41592-018-0112-1](https://doi.org/10.1038/s41592-018-0112-1)), Yemini et al. 2013 ([doi 10.1038/nmeth.2560](https://doi.org/10.1038/nmeth.2560)) |

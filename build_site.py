@@ -36,7 +36,7 @@ def parse_credits(md: str):
     while i < len(lines):
         l = lines[i].rstrip()
         if l.startswith("## "):
-            cur = (l[3:].strip(), [])
+            cur = (l[3:].strip(), [], [])
             sections.append(cur)
         elif l.startswith("|") and cur is not None:
             cells = [c.strip() for c in l.strip().strip("|").split("|")]
@@ -47,6 +47,8 @@ def parse_credits(md: str):
             break
         elif l.strip() and not l.startswith("#") and cur is None:
             intro.append(inline(l.strip()))
+        elif l.strip() and not l.startswith("#") and cur is not None:
+            cur[2].append(inline(l.strip()))
         i += 1
     return intro, sections, closing
 
@@ -95,16 +97,17 @@ NAV = """<header class="site-header"><div class="bar">
 def page() -> str:
     intro, sections, closing = parse_credits((HERE / "DATA_CREDITS.md").read_text(encoding="utf-8"))
     policy = parse_policy((HERE / "DATA_POLICY.md").read_text(encoding="utf-8"))
-    total = sum(len(r) for _, r in sections)
+    total = sum(len(r) for _, r, _n in sections)
     pills = "".join(
         f'<button class="pill" type="button" data-sec="{i}" aria-pressed="false">{html.escape(t)} · {len(r)}</button>'
-        for i, (t, r) in enumerate(sections))
+        for i, (t, r, _n) in enumerate(sections))
     tables = []
-    for i, (title, rows) in enumerate(sections):
+    for i, (title, rows, notes) in enumerate(sections):
+        note = "".join(f"<p class='note'>{n}</p>" for n in notes)
         trs = "\n".join(
             f"<tr><td>{a}</td><td>{licence_badge(b)}</td><td>{c}</td></tr>" for a, b, c in rows)
         tables.append(
-            f'<section class="sec" data-sec="{i}" aria-labelledby="s{i}"><h2 id="s{i}">{html.escape(title)}</h2>'
+            f'<section class="sec" data-sec="{i}" aria-labelledby="s{i}"><h2 id="s{i}">{html.escape(title)}</h2>{note}'
             f'<div class="table-wrap"><table><thead><tr><th>Source</th><th>Licence</th><th>Credit</th></tr></thead>'
             f"<tbody>\n{trs}\n</tbody></table></div></section>")
     cards = "".join(
