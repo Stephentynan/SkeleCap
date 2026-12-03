@@ -18,7 +18,7 @@ These people chose to share their work with us and asked to be credited. Thank y
 | [Cat overground walking, Supplement 4](https://doi.org/10.1113/JP287448) | Open access | Boris Prilutsky (Georgia Institute of Technology) and co-authors, *The Journal of Physiology* ([doi 10.1113/JP287448](https://doi.org/10.1113/JP287448)); full-body 3D kinematics and ground reaction forces of a walking cat, Vicon 120 Hz |
 | [TACO](https://taco2024.github.io/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Liu et al., CVPR 2024 ([arXiv 2401.08399](https://arxiv.org/abs/2401.08399)) |
 | [CtrlAni3D](https://github.com/luoxue-star/AniMer) | [MIT](https://github.com/luoxue-star/AniMer/blob/main/LICENSE) | Jin Lyu et al., "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer", CVPR 2025 ([arXiv:2412.00837](https://arxiv.org/abs/2412.00837)) |
-| [ButterFlySet](https://github.com/KaiAmino/ButterFlySet) | Shared by the authors, with their permission | Amino, K. and Fujii, K., "ButterFlySet: A 2D video dataset for pose estimation of the flying butterflies in the wild", *Visual observation and analysis of Vertebrate And Insect Behavior (VAIB) 2024* ([paper](https://homepages.inf.ed.ac.uk/rbf/VAIB24PAPERS/vaib24ka.pdf)); [dataset on GitHub](https://github.com/KaiAmino/ButterFlySet) |
+| [ButterFlySet](https://homepages.inf.ed.ac.uk/rbf/VAIB24PAPERS/vaib24ka.pdf) | Shared by the authors, with their permission | Amino, K. and Fujii, K., "ButterFlySet: A 2D video dataset for pose estimation of the flying butterflies in the wild", *Visual observation and analysis of Vertebrate And Insect Behavior (VAIB) 2024* ([paper](https://homepages.inf.ed.ac.uk/rbf/VAIB24PAPERS/vaib24ka.pdf)) |
 
 ## Human motion capture
 
